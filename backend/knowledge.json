@@ -1,0 +1,20 @@
+[
+ {
+  "law": "Maternity Benefit Act",
+  "section": "Section 12",
+  "category": "employment",
+  "content": "Under the Maternity Benefit Act 1961, an employer cannot dismiss a woman during maternity leave."
+ },
+ {
+  "law": "Domestic Violence Act",
+  "section": "Section 3",
+  "category": "violence",
+  "content": "The Protection of Women from Domestic Violence Act 2005 protects women from physical, emotional, sexual, and economic abuse."
+ },
+ {
+  "law": "Sexual Harassment Act",
+  "section": "Section 4",
+  "category": "workplace",
+  "content": "Every workplace must establish an Internal Complaints Committee to handle sexual harassment complaints."
+ }
+]
