@@ -1,8 +1,7 @@
 from vector_store import retrieve_documents
 from groq import Groq
 
-# Add your Groq API key here
-client = Groq(api_key="your_key")
+client = Groq()
 
 
 def generate_answer(question):
